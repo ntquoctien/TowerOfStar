@@ -46,8 +46,43 @@ Dự án phân tách dữ liệu thẻ bài, thẻ bài trong trận, quản lý
 | Kiến trúc | Component-based, Data-driven |
 | Lập trình | OOP, C# Events, Unity Coroutines |
 | Công cụ phát triển | Unity Editor Scripting, Unity MCP |
-
-
-
 | Quản lý mã nguồn | Git, GitHub |
+
+# Tower of Star — Turn-Based Card Battle Game
+
+Tower of Star is a 2D turn-based card battle prototype built with Unity and C#. Inspired by roguelike deck-building games such as Slay the Spire, it focuses on tactical card play, energy management, and an extensible combat system.
+
+## Project Overview
+
+The player fights an opponent using attack and defense cards. At the start of each turn, the player restores energy and draws cards. Each card has an energy cost, so the player must balance dealing damage with gaining Block to survive the enemy's next attack.
+
+The project separates card data, runtime card instances, deck management, character logic, battle states, and UI into dedicated components to support future gameplay expansion.
+
+Inspired by Slay the Spire and the roguelike deck-building genre.
+## Core Features
+
+- **Turn-Based Combat:** Alternate between player and enemy turns, with victory and defeat states.
+- **Card System:** Configure attack and defense cards using ScriptableObjects, with separate runtime card instances.
+- **Deck Management:** Manage the draw pile, hand, and discard pile; automatically reshuffle discarded cards when needed.
+- **Energy System:** Validate card costs and restore energy at the beginning of each player turn.
+- **Character System:** Handle health, Block, damage absorption, and defeat conditions.
+- **Enemy Intent:** Display the enemy's upcoming attack.
+- **Battle UI:** Update health bars, energy, card availability, pile counts, and battle results.
+- **Editor Tools:** Generate card assets, a card prefab, and the battle prototype scene through Unity Editor scripting.
+
+
+## Technologies
+
+| Category | Technologies |
+| --- | --- |
+| Game Engine | Unity 6 (6000.0.71f1) |
+| Programming Language | C# |
+| Rendering | Universal Render Pipeline (URP), 2D |
+| UI | Unity UI (uGUI), TextMesh Pro |
+| Data | ScriptableObject |
+| Architecture | Component-based, data-driven design |
+| Programming | OOP, C# events, Unity Coroutines |
+| Development Tools | Unity Editor Scripting, Unity MCP |
+| Version Control | Git, GitHub |
+
 
